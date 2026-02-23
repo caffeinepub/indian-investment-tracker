@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Merriweather:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Light mode - warm cream background with teal primary */
+    --background: 0.98 0.01 85;
+    --foreground: 0.22 0.02 210;
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.02 210;
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.02 210;
+    /* Deep teal - trust, financial growth */
+    --primary: 0.48 0.09 200;
+    --primary-foreground: 0.98 0.01 85;
+    /* Amber accent - prosperity */
+    --secondary: 0.78 0.12 65;
+    --secondary-foreground: 0.22 0.02 210;
+    --muted: 0.95 0.01 85;
+    --muted-foreground: 0.52 0.02 210;
+    --accent: 0.78 0.12 65;
+    --accent-foreground: 0.22 0.02 210;
+    /* Coral red for losses */
+    --destructive: 0.58 0.18 25;
+    --destructive-foreground: 0.98 0.01 85;
+    --border: 0.88 0.01 85;
+    --input: 0.88 0.01 85;
+    --ring: 0.48 0.09 200;
+    /* Chart colors - varied hues for category breakdown */
+    --chart-1: 0.48 0.09 200;
+    --chart-2: 0.78 0.12 65;
+    --chart-3: 0.65 0.15 145;
+    --chart-4: 0.72 0.14 320;
+    --chart-5: 0.55 0.11 280;
+    /* Success green for profits */
+    --success: 0.68 0.13 142;
+    --success-foreground: 0.98 0.01 85;
+    /* Warning amber */
+    --warning: 0.78 0.16 50;
+    --warning-foreground: 0.22 0.02 210;
+    /* Sidebar - subtle teal tint */
+    --sidebar: 0.97 0.01 195;
+    --sidebar-foreground: 0.22 0.02 210;
+    --sidebar-primary: 0.48 0.09 200;
+    --sidebar-primary-foreground: 0.98 0.01 85;
+    --sidebar-accent: 0.92 0.02 195;
+    --sidebar-accent-foreground: 0.22 0.02 210;
+    --sidebar-border: 0.88 0.01 195;
+    --sidebar-ring: 0.48 0.09 200;
+  }
+
+  .dark {
+    /* Dark mode - deep teal-black with warm accents */
+    --background: 0.15 0.02 210;
+    --foreground: 0.95 0.01 85;
+    --card: 0.20 0.02 210;
+    --card-foreground: 0.95 0.01 85;
+    --popover: 0.18 0.02 210;
+    --popover-foreground: 0.95 0.01 85;
+    /* Bright teal in dark mode */
+    --primary: 0.62 0.12 195;
+    --primary-foreground: 0.15 0.02 210;
+    /* Golden amber accent */
+    --secondary: 0.72 0.14 70;
+    --secondary-foreground: 0.15 0.02 210;
+    --muted: 0.25 0.02 210;
+    --muted-foreground: 0.65 0.02 195;
+    --accent: 0.72 0.14 70;
+    --accent-foreground: 0.15 0.02 210;
+    /* Softer red in dark mode */
+    --destructive: 0.62 0.16 28;
+    --destructive-foreground: 0.95 0.01 85;
+    --border: 0.28 0.02 210;
+    --input: 0.28 0.02 210;
+    --ring: 0.62 0.12 195;
+    --chart-1: 0.62 0.12 195;
+    --chart-2: 0.72 0.14 70;
+    --chart-3: 0.68 0.16 145;
+    --chart-4: 0.75 0.15 320;
+    --chart-5: 0.58 0.13 280;
+    --success: 0.72 0.14 145;
+    --success-foreground: 0.15 0.02 210;
+    --warning: 0.75 0.16 55;
+    --warning-foreground: 0.15 0.02 210;
+    --sidebar: 0.18 0.02 210;
+    --sidebar-foreground: 0.95 0.01 85;
+    --sidebar-primary: 0.62 0.12 195;
+    --sidebar-primary-foreground: 0.15 0.02 210;
+    --sidebar-accent: 0.23 0.02 210;
+    --sidebar-accent-foreground: 0.95 0.01 85;
+    --sidebar-border: 0.28 0.02 210;
+    --sidebar-ring: 0.62 0.12 195;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
